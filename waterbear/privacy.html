@@ -32,7 +32,7 @@ em { color: var(--muted); font-style: normal; }
 </nav>
 <article>
 <h1>Waterbear privacy policy</h1>
-<p><em>Effective 1 Jan 2027.</em></p>
+<p><em>Effective 2 Jan 2027.</em></p>
 <p>Waterbear is a water reminder for iPhone, iPad, Apple Watch, Android phones and tablets, and Wear OS, made by Devesh Rane ("I"). This policy covers all of them.</p>
 <h2>The short version</h2>
 <ul><li>
@@ -44,7 +44,7 @@ Two optional Waterbear Plus extras send data to another service. Both are off un
 <ul><li>
 <strong>Notion</strong>: your drinks go to your own Notion.
 </li><li>
-<strong>Automatic hot days</strong> (Android only): your approximate location goes to a weather service.
+<strong>Automatic hot days</strong>: your approximate area, rounded to about 10 km, goes to a weather service: Apple Weather on iPhone and iPad, MET Norway on Android.
 </li></ul>
 </li><li>
 <strong>If you email me</strong>, I get your email address and your message, and I use them only to answer you.
@@ -98,16 +98,20 @@ your reminder times and the units you use.
 </li><li>
 <strong>Disconnecting</strong> stops new drinks being sent and removes the secret from your device. Rows already in Notion stay there until you delete them.
 </li></ul>
-<h2>Weather for automatic hot days (optional, Waterbear Plus, Android only)</h2>
-<p>If you turn on automatic hot days on Android, Waterbear asks for your approximate location and checks today's forecast once a day, only while the app is open. The iPhone app doesn't have this feature and doesn't ask for your location.</p>
+<h2>Weather for automatic hot days (optional, Waterbear Plus)</h2>
+<p>If you turn on automatic hot days, Waterbear asks for your approximate location and checks today's forecast once a day, only while the app is open. It uses your location for nothing else.</p>
 <ul><li>
-<strong>Where it goes:</strong> to MET Norway's free forecast service, with your position rounded to about 10 km.
+<strong>Before anything is sent,</strong> your position is rounded to about 10 km on your device. Waterbear never sends or saves the position itself.
 </li><li>
-<strong>What MET Norway sees:</strong> that rounded position, your IP address, and the app's name, version and support contact. Nothing in the request names you.
+<strong>On iPhone and iPad,</strong> the rounded position goes to Apple Weather. <a href="https://developer.apple.com/weatherkit/">Apple says</a> it uses it only to provide the forecast, doesn't link it to anything that identifies you, and doesn't track it from one request to the next.
 </li><li>
-<strong>What Waterbear keeps on your device:</strong> today's result ("hot" or not, and the temperature), and the last forecast with the rounded position it was for, so it doesn't download the same forecast twice. A new forecast replaces the old one.
+<strong>On Android,</strong> the rounded position goes to MET Norway's free forecast service. MET Norway also sees your IP address, and the app's name, version and support contact. Nothing in the request names you.
+</li><li>
+<strong>What Waterbear keeps on your device:</strong> today's result ("hot" or not, and the temperature). On Android it also keeps the last forecast with the rounded position it was for, so it doesn't download the same forecast twice. A new forecast replaces the old one.
+</li><li>
+<strong>If you say no to location,</strong> automatic hot days stays off. You can still mark a hot day yourself.
 </li></ul>
-<p>Weather data is from MET Norway, licensed CC BY 4.0.</p>
+<p>Weather data is from Apple Weather and <a href="https://developer.apple.com/weatherkit/data-source-attribution/">its data sources</a> on iPhone and iPad, and from MET Norway, licensed CC BY 4.0, on Android.</p>
 <h2>Reports and exports (Waterbear Plus)</h2>
 <p>The doctor report (PDF) and the history export (CSV) are made on your device. They go only where you save or send them.</p>
 <h2>Siri</h2>
